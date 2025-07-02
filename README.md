@@ -134,10 +134,17 @@ Vinoba Bhave University, Hazaribag (Jharkhand) | 2022-2024
 
 ## 📞 Contact
 
-- 📧 Email: devmanish2810@gmail.com
-- 🌐 [Portfolio](https://www.devmanish.info)
-- 💼 [LinkedIn](https://www.linkedin.com/in/manish-kumar-6959602bb)
-- 🏆 [GitHub](https://github.com/mkv-manish)
+<p>
+  <a href="mailto:devmanish2810@gmail.com"><img src="https://img.shields.io/badge/Email-devmanish2810@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.devmanish.info"><img src="https://img.shields.io/badge/Portfolio-devmanish.info-181717?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/manish-kumar-6959602bb"><img src="https://img.shields.io/badge/LinkedIn-manish--kumar--6959602bb-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/mkv-manish"><img src="https://img.shields.io/badge/GitHub-mkv--manish-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Location-Jharkhand,%20India-4caf50?style=for-the-badge&logo=google-maps&logoColor=white" />
+</p>
+
 
 ---
 
