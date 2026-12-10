@@ -45,11 +45,11 @@ I helped build the frontend for a company research platform covering Indian busi
 ### More Projects
 
 - **[School Management](https://school-management-pied-sigma.vercel.app/)** — A portal connecting administrators, teachers, students, and parents.
-- **[KCM Group CRM](https://admin-kcm.vercel.app/)** — A real estate admin workspace for properties, agents, and approvals. Requires sign-in.
 - **[Kavya Diagnostic Centre](https://kavya-diagnostic-centre.vercel.app/)** — A searchable lab test catalogue with preparation details and booking enquiries.
 - **[Neelkanth Sweet House](https://neelkanth-sweets.vercel.app/)** — A local sweet shop website with product browsing, festive gifting, and direct enquiries.
 - **[Sara Unisex Gym](https://sara-unisex-zym.vercel.app/)** — A gym website with membership plans, training information, and joining enquiries.
 - **[BTC Design Studio](https://architect-studio-two.vercel.app/)** — An architecture portfolio covering residential design and planning services.
+- - **[KCM Group CRM](https://admin-kcm.vercel.app/)** — A real estate admin workspace for properties, agents, and approvals. Requires sign-in.
 
 [Explore the projects on my portfolio](https://www.mkmanish.info/#projects)
 
@@ -61,8 +61,7 @@ I helped build the frontend for a company research platform covering Indian busi
 | State | ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white) · React Context |
 | Backend and auth | ![Node.js](https://img.shields.io/badge/Node.js-2E6930?style=flat-square&logo=nodedotjs&logoColor=white) · Express.js · NextAuth.js · JWT |
 | Data | ![MongoDB](https://img.shields.io/badge/MongoDB-0F3D2E?style=flat-square&logo=mongodb&logoColor=white) · Mongoose |
-| Developer tools | ![Git](https://img.shields.io/badge/Git-C43B20?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel) · GitHub · Postman |
-
+| Developer tools | ![Git](https://img.shields.io/badge/Git-C43B20?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-C24B20?style=flat-square&logo=postman&logoColor=white) |
 ## 💼 Experience
 
 **Frontend Developer · Paydoz (team project)**  
@@ -79,7 +78,7 @@ Jun – Jul 2024 · Worked on e-commerce storefronts, MongoDB data models, and a
 
 ## 🎓 Education
 
-**Master of Computer Applications (MCA)** · Vinoba Bhave University, Hazaribag  
+**Master of Computer Applications (MCA)** · Vinoba Bhave University, Hazaribag Jharkhand 
 2022–2024
 
 ---
