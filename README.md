@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a full-stack developer from Jharkhand, India. I turn everyday workflows into software, from recording milk deliveries to researching companies and managing school operations. I work across responsive interfaces, application state, APIs, authentication, and data models.
+I'm a full-stack developer from Giridih, Jharkhand, India. I turn everyday workflows into software, from recording milk deliveries to researching companies and managing school operations. I work across responsive interfaces, application state, APIs, authentication, and data models.
 
 ## 🚀 Featured Work
 
@@ -49,7 +49,7 @@ I helped build the frontend for a company research platform covering Indian busi
 - **[Neelkanth Sweet House](https://neelkanth-sweets.vercel.app/)** — A local sweet shop website with product browsing, festive gifting, and direct enquiries.
 - **[Sara Unisex Gym](https://sara-unisex-zym.vercel.app/)** — A gym website with membership plans, training information, and joining enquiries.
 - **[BTC Design Studio](https://architect-studio-two.vercel.app/)** — An architecture portfolio covering residential design and planning services.
-- - **[KCM Group CRM](https://admin-kcm.vercel.app/)** — A real estate admin workspace for properties, agents, and approvals. Requires sign-in.
+- **[KCM Group CRM](https://admin-kcm.vercel.app/)** — A real estate admin workspace for properties, agents, and approvals. Requires sign-in.
 
 [Explore the projects on my portfolio](https://www.mkmanish.info/#projects)
 
