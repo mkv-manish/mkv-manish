@@ -28,6 +28,12 @@ My Android product for Indian dairies brings daily milk deliveries, customer rec
 
 [![Explore Milk Walla](https://img.shields.io/badge/Explore_Milk_Walla-AFED34?style=for-the-badge&logo=android&logoColor=202B13)](https://www.milkwalla.in/)
 
+### 🛕 Jharkhand Dham
+
+I built a bilingual pilgrimage guide to Jharkhand Dham in Giridih. It brings together local stories, temple photography, and practical information to help visitors plan their trip.
+
+[![Visit Jharkhand Dham](https://img.shields.io/badge/Visit_Jharkhand_Dham-AFED34?style=for-the-badge)](https://www.jharkhanddham.in/)
+
 ### 📊 Paydoz
 
 I helped build the frontend for a company research platform covering Indian businesses, director networks, and IPOs. I developed responsive research and IPO views, integrated SIP, PPF, and GST calculators, and managed API-driven state with Redux Toolkit.
@@ -40,7 +46,6 @@ I helped build the frontend for a company research platform covering Indian busi
 
 - **[School Management](https://school-management-pied-sigma.vercel.app/)** — A portal connecting administrators, teachers, students, and parents.
 - **[KCM Group CRM](https://admin-kcm.vercel.app/)** — A real estate admin workspace for properties, agents, and approvals. Requires sign-in.
-- **[Jharkhand Dham](https://www.jharkhanddham.in/)** — A bilingual pilgrimage guide with local stories, temple photography, and visitor information.
 - **[Kavya Diagnostic Centre](https://kavya-diagnostic-centre.vercel.app/)** — A searchable lab test catalogue with preparation details and booking enquiries.
 - **[Neelkanth Sweet House](https://neelkanth-sweets.vercel.app/)** — A local sweet shop website with product browsing, festive gifting, and direct enquiries.
 - **[Sara Unisex Gym](https://sara-unisex-zym.vercel.app/)** — A gym website with membership plans, training information, and joining enquiries.
@@ -52,7 +57,7 @@ I helped build the frontend for a company research platform covering Indian busi
 
 | Area | Tools |
 | --- | --- |
-| Frontend | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss) · Framer Motion |
+| Frontend | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=24292F) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss) · Framer Motion |
 | State | ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white) · React Context |
 | Backend and auth | ![Node.js](https://img.shields.io/badge/Node.js-2E6930?style=flat-square&logo=nodedotjs&logoColor=white) · Express.js · NextAuth.js · JWT |
 | Data | ![MongoDB](https://img.shields.io/badge/MongoDB-0F3D2E?style=flat-square&logo=mongodb&logoColor=white) · Mongoose |
@@ -68,18 +73,9 @@ Jun – Jul 2024 · Worked on e-commerce storefronts, MongoDB data models, and a
 
 ## 📈 GitHub Activity
 
-<p align="center">
-  <img width="390" src="https://github-readme-stats.vercel.app/api?username=mkv-manish&amp;show_icons=true&amp;theme=github_dark&amp;title_color=AFED34&amp;icon_color=AFED34&amp;hide_border=true" alt="Manish Kumar's GitHub stats" />
-  <img width="320" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkv-manish&amp;layout=compact&amp;theme=github_dark&amp;title_color=AFED34&amp;hide_border=true" alt="Most-used languages in Manish Kumar's GitHub repositories" />
-</p>
-
-<p align="center">
-  <img width="710" src="https://github-profile-trophy.vercel.app/?username=mkv-manish&amp;theme=onestar&amp;column=6&amp;no-frame=true&amp;no-bg=true&amp;margin-w=8&amp;margin-h=8" alt="Manish Kumar's GitHub trophies" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/mkv-manish?tab=repositories">Browse my repositories</a>
-</p>
+| 👨‍💻 [Profile & contributions](https://github.com/mkv-manish) | 📂 [Public repositories](https://github.com/mkv-manish?tab=repositories) |
+| --- | --- |
+| View my contribution history and pinned projects. | Browse source code and project READMEs. |
 
 ## 🎓 Education
 
